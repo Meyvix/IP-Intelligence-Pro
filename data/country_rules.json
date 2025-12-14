@@ -1,0 +1,9 @@
+{
+  "high_risk_countries": [
+    "CN",
+    "RU",
+    "KP"
+  ],
+  "blocked_countries": [],
+  "notes": "Country-specific rules for IP classification"
+}

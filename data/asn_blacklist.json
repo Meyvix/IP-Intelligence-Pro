@@ -1,0 +1,8 @@
+{
+  "blacklisted_asns": [
+    "AS44477",
+    "AS40676"
+  ],
+  "description": "Known problematic ASNs",
+  "last_updated": "2025-01-15"
+}

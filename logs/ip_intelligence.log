@@ -1,0 +1,16 @@
+2025-12-15 00:07:47 - __main__ - INFO - Launching GUI dashboard...
+2025-12-15 00:08:15 - core.analyzer - INFO - Starting analysis for IP: 77.221.159.46
+2025-12-15 00:08:31 - core.ip_classifier - ERROR - IPInfo API error: 403
+2025-12-15 00:08:50 - core.blacklist.abuseipdb - ERROR - AbuseIPDB API error: 401
+2025-12-15 00:09:09 - core.google_clean.decision - INFO - Google Clean Decision: SUITABLE (Score: 100/100)
+2025-12-15 00:09:09 - core.analyzer - INFO - Analysis completed for IP: 77.221.159.46
+2025-12-15 00:29:23 - __main__ - INFO - Launching GUI dashboard...
+2025-12-15 00:29:40 - core.analyzer - INFO - Starting analysis for IP: 77.221.159.46
+2025-12-15 00:30:34 - core.google_clean.decision - INFO - Google Clean Decision: SUITABLE (Score: 100/100)
+2025-12-15 00:30:34 - core.analyzer - INFO - Analysis completed for IP: 77.221.159.46
+2025-12-15 00:31:57 - core.analyzer - INFO - Starting analysis for IP: 141.98.210.21
+2025-12-15 00:32:51 - core.google_clean.decision - INFO - Google Clean Decision: NOT SUITABLE (Score: 90/100)
+2025-12-15 00:32:51 - core.analyzer - INFO - Analysis completed for IP: 141.98.210.21
+2025-12-15 00:37:42 - core.analyzer - INFO - Starting analysis for IP: 193.233.230.137
+2025-12-15 00:38:39 - core.google_clean.decision - INFO - Google Clean Decision: NOT SUITABLE (Score: 90/100)
+2025-12-15 00:38:39 - core.analyzer - INFO - Analysis completed for IP: 193.233.230.137

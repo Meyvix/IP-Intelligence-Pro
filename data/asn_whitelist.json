@@ -1,0 +1,9 @@
+{
+  "whitelisted_asns": [
+    "AS15169",
+    "AS8075",
+    "AS16509"
+  ],
+  "description": "Trusted ASNs (Google, Microsoft, Amazon)",
+  "last_updated": "2025-01-15"
+}

@@ -1,0 +1,35 @@
+{
+  "api_keys": {
+    "abuseipdb": "65968d4e46a47e9e030c3646fabedfc5ee6d53085d3722c8ff8262184c8856bb562553028919dc0d",
+    "ipinfo": "027925d32a56c0",
+    "ipqualityscore": "YOUR_IPQS_KEY_OPTIONAL"
+  },
+  "cache": {
+    "enabled": true,
+    "ttl": 3600,
+    "max_size": 1000
+  },
+  "rate_limiting": {
+    "enabled": true,
+    "requests_per_minute": 30
+  },
+  "blacklist_checks": {
+    "spamhaus": true,
+    "abuseipdb": true,
+    "uceprotect": true,
+    "sorbs": true
+  },
+  "google_clean_rules": {
+    "max_risk_score": 20,
+    "require_residential": true,
+    "block_vpn": true,
+    "block_proxy": true,
+    "block_tor": true,
+    "block_datacenter": true,
+    "max_abuse_reports": 0
+  },
+  "export": {
+    "default_format": "json",
+    "output_dir": "reports"
+  }
+}
